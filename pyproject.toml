@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokenlist-check"
+version = "0.1.0"
+description = "Check a saved Uniswap-format token list JSON file for schema, EIP-55 checksum, duplicate and undefined-tag errors, offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["token-list", "uniswap", "eip-55", "ethereum", "json", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+tokenlist-check = "tokenlist_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/tokenlist-check"
+Repository = "https://github.com/bde-labs/tokenlist-check"
+Issues = "https://github.com/bde-labs/tokenlist-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["tokenlist_check*"]

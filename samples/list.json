@@ -1,0 +1,50 @@
+{
+  "name": "Example List",
+  "timestamp": "2026-01-02T03:04:05.678Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {
+    "stable": {
+      "name": "Stable",
+      "description": "Made up"
+    }
+  },
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+      "decimals": 18,
+      "name": "T1 Token",
+      "symbol": "T1",
+      "logoURI": "https://example.com/t1.png",
+      "tags": [
+        "stable"
+      ]
+    },
+    {
+      "chainId": 1,
+      "address": "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359",
+      "decimals": 18,
+      "name": "T2 Token",
+      "symbol": "T2",
+      "logoURI": "ipfs://QmExample"
+    },
+    {
+      "chainId": 1,
+      "address": "0xdbF03B407c01E7cD3CBea99509d93f8DDDC8C6FB",
+      "decimals": 18,
+      "name": "T3 Token",
+      "symbol": "T3"
+    },
+    {
+      "chainId": 10,
+      "address": "0xA1A1a1a1A1A1A1A1A1a1a1a1a1a1A1A1a1A1a1a1",
+      "decimals": 18,
+      "name": "T4 Token",
+      "symbol": "T4"
+    }
+  ]
+}
